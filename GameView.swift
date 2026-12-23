@@ -11,7 +11,7 @@ struct GameView: View {
     var body: some View {
         ZStack {
             SceneView(
-                scene: scene,
+                scene: scene.scene,
                 pointOfView: scene.playerCamera,
                 options: [.rendersContinuously]
             )
