@@ -4,7 +4,7 @@ import UIKit
 final class ForestScene {
     let scene = SCNScene()
     let playerCamera = SCNCamera()
-    private let cameraNode = SCNNode()
+    let cameraNode = SCNNode()
     private var heading: Float = 0
 
     init() {
